@@ -916,6 +916,11 @@
           if (tower) tower.style.opacity = '1';
         } else {
           tab.className = 'tier-tab py-2.5 px-2 text-xs rule-all bg-nahran-pure text-nahran-slate hover:text-nahran-charcoal transition-colors cursor-pointer';
+          if (tower) tower.style.opacity = '0.55';
+        }
+      });
+    }
+
     // 2. Executive Supply & Production Brief Builder ('مذكرة التوريد والكميات')
     function prefillProjectType(typeLabel) {
       const select = document.getElementById('brief-type');
